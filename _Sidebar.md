@@ -4,6 +4,7 @@
 - [Installation](https://github.com/dunarand/dunamodmanager/wiki/Installation-Guide)
 - [First Mod Quickstart](https://github.com/dunarand/dunamodmanager/wiki/Quickstart-Tutorial)
 - [Steam Deck & Handhelds](https://github.com/dunarand/dunamodmanager/wiki/Steam-Deck-Setup)
+- [AppImage Desktop Integration](https://github.com/dunarand/dunamodmanager/wiki/AppImage-Desktop-Integration)
 - [Nexus Mods Setup](https://github.com/dunarand/dunamodmanager/wiki/Nexus-Mods-Integration)
 - [Optional GitHub Token Setup](https://github.com/dunarand/dunamodmanager/wiki/GitHub-Token-Setup)
 
