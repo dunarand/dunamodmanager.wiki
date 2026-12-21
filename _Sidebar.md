@@ -5,6 +5,7 @@
 - [First Mod Quickstart](https://github.com/dunarand/dunamodmanager/wiki/Quickstart-Tutorial)
 - [Steam Deck & Handhelds](https://github.com/dunarand/dunamodmanager/wiki/Steam-Deck-Setup)
 - [Nexus Mods Setup](https://github.com/dunarand/dunamodmanager/wiki/Nexus-Mods-Integration)
+- [Optional GitHub Token Setup](https://github.com/dunarand/dunamodmanager/wiki/GitHub-Token-Setup)
 
 ### Use DMM
 
